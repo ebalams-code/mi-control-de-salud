@@ -3,4 +3,6 @@
 body{background:var(--f);color:var(--t);font:1.125rem/1.6 system-ui,sans-serif;margin:0}
 main{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}h2{font-size:1.3rem;margin:2rem 0 .4rem}
-a{color:var(--a)}p,ul{margin:.4rem 0 1rem}.s{color:var(--s)}footer{border-top:1px solid var(--l);margin-top:2.5rem;padding-top:1rem}
+a{color:var(--a)}p,ul,ol{margin:.4rem 0 1rem}.s{color:var(--s)}footer{border-top:1px solid var(--l);margin-top:2.5rem;padding-top:1rem}
+h3{font-size:1.1rem;margin:1.5rem 0 .3rem}li{margin:.3rem 0}
+.b{display:inline-block;background:var(--a);color:var(--f);font-weight:600;padding:.8rem 1.4rem;border-radius:2rem;text-decoration:none}
